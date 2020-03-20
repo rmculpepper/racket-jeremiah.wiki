@@ -1,7 +1,5 @@
 Meta data
-- title slug (for shorter/predictable permalinks?)
 - updated date
-- post id (URI) overrides Atom id (for migration)
 
 Draft mode
 - default is norender
